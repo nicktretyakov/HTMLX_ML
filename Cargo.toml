@@ -21,13 +21,13 @@ once_cell = "1.19"
 async-stream = "0.3"
 
 # ML (unchanged)
-burn = "0.15"
+burn = "0.17"
 candle-core = { version = "0.6", features = ["cuda"] }
 candle-transformers = "0.6"
 tract = "0.21"
 linfa = "0.7"
 shap = "0.1"
-tch = "0.17"
+tch = "0.19"
 
 # Utils (unchanged, no ClamAV)
 printpdf = "0.7"
